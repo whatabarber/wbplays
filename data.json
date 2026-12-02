@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-01",
-  "analysis_date": "2026-12-01",
+  "updated": "2026-12-02",
+  "analysis_date": "2026-12-02",
   "names": [
     {
       "sym": "SPY",
       "co": "S&P 500 ETF",
-      "spot": 732.92,
-      "price": "$732.92",
-      "chg": "-4.7% \u00b7 1mo",
+      "spot": 739.05,
+      "price": "$739.05",
+      "chg": "-2.2% \u00b7 1mo",
       "dir": "down",
       "trend": "down",
       "levels": [
@@ -21,7 +21,7 @@
         ],
         [
           "Range",
-          "69% of 52wk"
+          "73% of 52wk"
         ]
       ],
       "call": {
@@ -34,11 +34,11 @@
           ],
           [
             "Momentum",
-            "RSI(14) is 47 \u2014 neutral, no clear momentum either way"
+            "RSI(14) is 50 \u2014 neutral, no clear momentum either way"
           ],
           [
             "Levels",
-            "Resistance $775.64 (5.8% away). Support $686.75. Prior day's range: $719.61\u2013$729.15."
+            "Resistance $775.64 (5.0% away). Support $686.75. Prior day's range: $728.83\u2013$735.74."
           ]
         ]
       },
@@ -52,23 +52,23 @@
           ],
           [
             "Momentum",
-            "RSI(14) is 47 \u2014 neutral, no clear momentum either way"
+            "RSI(14) is 50 \u2014 neutral, no clear momentum either way"
           ],
           [
             "Levels",
-            "Support $686.75 (6.3% away). Resistance $775.64. Prior day's range: $719.61\u2013$729.15."
+            "Support $686.75 (7.1% away). Resistance $775.64. Prior day's range: $728.83\u2013$735.74."
           ]
         ]
       },
-      "ivNear": 0.167,
-      "ivFar": 0.205
+      "ivNear": 0.0,
+      "ivFar": 0.0
     },
     {
       "sym": "TSLA",
       "co": "Tesla, Inc.",
-      "spot": 413.73,
-      "price": "$413.73",
-      "chg": "+2.6% \u00b7 1mo",
+      "spot": 424.46,
+      "price": "$424.46",
+      "chg": "+6.2% \u00b7 1mo",
       "dir": "up",
       "trend": "up",
       "levels": [
@@ -78,11 +78,11 @@
         ],
         [
           "Resistance",
-          "$414.23"
+          "$417.00"
         ],
         [
           "Range",
-          "58% of 52wk"
+          "63% of 52wk"
         ]
       ],
       "call": {
@@ -95,11 +95,11 @@
           ],
           [
             "Momentum",
-            "RSI(14) is 60 \u2014 neutral-to-bullish momentum"
+            "RSI(14) is 63 \u2014 neutral-to-bullish momentum"
           ],
           [
             "Levels",
-            "Resistance $414.23 (0.1% away). Support $338.15. Prior day's range: $384.66\u2013$401.18."
+            "Resistance $417.00 (-1.8% away). Support $338.15. Prior day's range: $404.11\u2013$417.00."
           ]
         ]
       },
@@ -113,23 +113,23 @@
           ],
           [
             "Momentum",
-            "RSI(14) is 60 \u2014 neutral-to-bullish momentum"
+            "RSI(14) is 63 \u2014 neutral-to-bullish momentum"
           ],
           [
             "Levels",
-            "Support $338.15 (18.3% away). Resistance $414.23. Prior day's range: $384.66\u2013$401.18."
+            "Support $338.15 (20.3% away). Resistance $417.00. Prior day's range: $404.11\u2013$417.00."
           ]
         ]
       },
-      "ivNear": 0.532,
-      "ivFar": 0.525
+      "ivNear": 0.008,
+      "ivFar": 0.002
     },
     {
       "sym": "PLTR",
       "co": "Palantir Technologies",
-      "spot": 168.39,
-      "price": "$168.39",
-      "chg": "-14.3% \u00b7 1mo",
+      "spot": 180.55,
+      "price": "$180.55",
+      "chg": "-1.9% \u00b7 1mo",
       "dir": "down",
       "trend": "down",
       "levels": [
@@ -139,11 +139,11 @@
         ],
         [
           "Resistance",
-          "$193.92"
+          "$187.55"
         ],
         [
           "Range",
-          "58% of 52wk"
+          "70% of 52wk"
         ]
       ],
       "call": {
@@ -156,17 +156,17 @@
           ],
           [
             "Momentum",
-            "RSI(14) is 49 \u2014 neutral, no clear momentum either way"
+            "RSI(14) is 57 \u2014 neutral-to-bullish momentum"
           ],
           [
             "Levels",
-            "Resistance $193.92 (15.2% away). Support $142.28. Prior day's range: $164.80\u2013$173.22."
+            "Resistance $187.55 (3.9% away). Support $142.28. Prior day's range: $168.29\u2013$174.17."
           ]
         ]
       },
       "put": {
-        "verdict": "go",
-        "vlabel": "Looks solid",
+        "verdict": "wait",
+        "vlabel": "Wait",
         "why": [
           [
             "Trend",
@@ -174,23 +174,23 @@
           ],
           [
             "Momentum",
-            "RSI(14) is 49 \u2014 neutral, no clear momentum either way"
+            "RSI(14) is 57 \u2014 neutral-to-bullish momentum"
           ],
           [
             "Levels",
-            "Support $142.28 (15.5% away). Resistance $193.92. Prior day's range: $164.80\u2013$173.22."
+            "Support $142.28 (21.2% away). Resistance $187.55. Prior day's range: $168.29\u2013$174.17."
           ]
         ]
       },
-      "ivNear": 0.658,
-      "ivFar": 0.537
+      "ivNear": 0.0,
+      "ivFar": 0.0
     },
     {
       "sym": "AAPL",
       "co": "Apple Inc.",
-      "spot": 354.0,
-      "price": "$354.00",
-      "chg": "+1.5% \u00b7 1mo",
+      "spot": 351.19,
+      "price": "$351.19",
+      "chg": "+2.0% \u00b7 1mo",
       "dir": "up",
       "trend": "up",
       "levels": [
@@ -204,12 +204,12 @@
         ],
         [
           "Range",
-          "94% of 52wk"
+          "92% of 52wk"
         ]
       ],
       "call": {
-        "verdict": "wait",
-        "vlabel": "Wait",
+        "verdict": "go",
+        "vlabel": "Looks solid",
         "why": [
           [
             "Trend",
@@ -217,11 +217,11 @@
           ],
           [
             "Momentum",
-            "RSI(14) is 55 \u2014 neutral-to-bullish momentum"
+            "RSI(14) is 52 \u2014 neutral, no clear momentum either way"
           ],
           [
             "Levels",
-            "Resistance $360.83 (1.9% away). Support $325.08. Prior day's range: $355.64\u2013$359.50."
+            "Resistance $360.83 (2.7% away). Support $325.08. Prior day's range: $352.11\u2013$359.44."
           ]
         ]
       },
@@ -235,23 +235,23 @@
           ],
           [
             "Momentum",
-            "RSI(14) is 55 \u2014 neutral-to-bullish momentum"
+            "RSI(14) is 52 \u2014 neutral, no clear momentum either way"
           ],
           [
             "Levels",
-            "Support $325.08 (8.2% away). Resistance $360.83. Prior day's range: $355.64\u2013$359.50."
+            "Support $325.08 (7.4% away). Resistance $360.83. Prior day's range: $352.11\u2013$359.44."
           ]
         ]
       },
-      "ivNear": 0.237,
-      "ivFar": 0.245
+      "ivNear": 0.0,
+      "ivFar": 0.0
     },
     {
       "sym": "META",
       "co": "Meta Platforms, Inc.",
-      "spot": 633.47,
-      "price": "$633.47",
-      "chg": "+1.4% \u00b7 1mo",
+      "spot": 647.97,
+      "price": "$647.97",
+      "chg": "+5.4% \u00b7 1mo",
       "dir": "up",
       "trend": "down",
       "levels": [
@@ -265,7 +265,7 @@
         ],
         [
           "Range",
-          "44% of 52wk"
+          "49% of 52wk"
         ]
       ],
       "call": {
@@ -278,11 +278,11 @@
           ],
           [
             "Momentum",
-            "RSI(14) is 51 \u2014 neutral, no clear momentum either way"
+            "RSI(14) is 55 \u2014 neutral, no clear momentum either way"
           ],
           [
             "Levels",
-            "Resistance $648.45 (2.4% away). Support $558.68. Prior day's range: $620.80\u2013$636.62."
+            "Resistance $648.45 (0.1% away). Support $558.68. Prior day's range: $621.80\u2013$641.85."
           ]
         ]
       },
@@ -296,16 +296,16 @@
           ],
           [
             "Momentum",
-            "RSI(14) is 51 \u2014 neutral, no clear momentum either way"
+            "RSI(14) is 55 \u2014 neutral, no clear momentum either way"
           ],
           [
             "Levels",
-            "Support $558.68 (11.8% away). Resistance $648.45. Prior day's range: $620.80\u2013$636.62."
+            "Support $558.68 (13.8% away). Resistance $648.45. Prior day's range: $621.80\u2013$641.85."
           ]
         ]
       },
-      "ivNear": 0.501,
-      "ivFar": 0.525
+      "ivNear": 0.0,
+      "ivFar": 0.008
     }
   ]
 }
