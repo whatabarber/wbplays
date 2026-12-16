@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-15",
-  "analysis_date": "2026-12-15",
+  "updated": "2026-12-16",
+  "analysis_date": "2026-12-16",
   "names": [
     {
       "sym": "SPY",
       "co": "S&P 500 ETF",
-      "spot": 697.43,
-      "price": "$697.43",
-      "chg": "-7.9% \u00b7 1mo",
+      "spot": NaN,
+      "price": "$nan",
+      "chg": "nan% \u00b7 1mo",
       "dir": "down",
-      "trend": "down",
+      "trend": "range",
       "levels": [
         [
           "Support",
@@ -17,20 +17,20 @@
         ],
         [
           "Resistance",
-          "$760.12"
+          "$749.82"
         ],
         [
           "Range",
-          "46% of 52wk"
+          "nan% of 52wk"
         ]
       ],
       "call": {
-        "verdict": "skip",
-        "vlabel": "Skip",
+        "verdict": "wait",
+        "vlabel": "Wait",
         "why": [
           [
             "Trend",
-            "Currently in a downtrend (price below both the 20 & 50-day averages)."
+            "Currently in no clear trend (price is mixed against the 20/50-day averages)."
           ],
           [
             "Momentum",
@@ -38,7 +38,7 @@
           ],
           [
             "Levels",
-            "Resistance $760.12 (9.0% away). Support $686.75. Prior day's range: $701.79\u2013$711.43."
+            "Resistance $749.82 (nan% away). Support $686.75. Prior day's range: $697.33\u2013$711.64."
           ]
         ]
       },
@@ -48,7 +48,7 @@
         "why": [
           [
             "Trend",
-            "Currently in a downtrend (price below both the 20 & 50-day averages)."
+            "Currently in no clear trend (price is mixed against the 20/50-day averages)."
           ],
           [
             "Momentum",
@@ -56,7 +56,7 @@
           ],
           [
             "Levels",
-            "Support $686.75 (1.5% away). Resistance $760.12. Prior day's range: $701.79\u2013$711.43."
+            "Support $686.75 (nan% away). Resistance $749.82. Prior day's range: $697.33\u2013$711.64."
           ]
         ]
       },
@@ -66,9 +66,9 @@
     {
       "sym": "TSLA",
       "co": "Tesla, Inc.",
-      "spot": 362.57,
-      "price": "$362.57",
-      "chg": "-8.8% \u00b7 1mo",
+      "spot": NaN,
+      "price": "$nan",
+      "chg": "nan% \u00b7 1mo",
       "dir": "down",
       "trend": "range",
       "levels": [
@@ -82,7 +82,7 @@
         ],
         [
           "Range",
-          "32% of 52wk"
+          "nan% of 52wk"
         ]
       ],
       "call": {
@@ -99,7 +99,7 @@
           ],
           [
             "Levels",
-            "Resistance $430.50 (18.7% away). Support $343.60. Prior day's range: $343.60\u2013$352.95."
+            "Resistance $430.50 (nan% away). Support $343.60. Prior day's range: $349.03\u2013$370.58."
           ]
         ]
       },
@@ -117,7 +117,7 @@
           ],
           [
             "Levels",
-            "Support $343.60 (5.2% away). Resistance $430.50. Prior day's range: $343.60\u2013$352.95."
+            "Support $343.60 (nan% away). Resistance $430.50. Prior day's range: $349.03\u2013$370.58."
           ]
         ]
       },
@@ -127,11 +127,11 @@
     {
       "sym": "PLTR",
       "co": "Palantir Technologies",
-      "spot": 175.89,
-      "price": "$175.89",
-      "chg": "+2.5% \u00b7 1mo",
-      "dir": "up",
-      "trend": "down",
+      "spot": NaN,
+      "price": "$nan",
+      "chg": "nan% \u00b7 1mo",
+      "dir": "down",
+      "trend": "range",
       "levels": [
         [
           "Support",
@@ -143,16 +143,16 @@
         ],
         [
           "Range",
-          "65% of 52wk"
+          "nan% of 52wk"
         ]
       ],
       "call": {
-        "verdict": "skip",
-        "vlabel": "Skip",
+        "verdict": "wait",
+        "vlabel": "Wait",
         "why": [
           [
             "Trend",
-            "Currently in a downtrend (price below both the 20 & 50-day averages)."
+            "Currently in no clear trend (price is mixed against the 20/50-day averages)."
           ],
           [
             "Momentum",
@@ -160,17 +160,17 @@
           ],
           [
             "Levels",
-            "Resistance $192.22 (9.3% away). Support $142.28. Prior day's range: $173.11\u2013$181.00."
+            "Resistance $192.22 (nan% away). Support $142.28. Prior day's range: $175.78\u2013$182.73."
           ]
         ]
       },
       "put": {
-        "verdict": "go",
-        "vlabel": "Looks solid",
+        "verdict": "wait",
+        "vlabel": "Wait",
         "why": [
           [
             "Trend",
-            "Currently in a downtrend (price below both the 20 & 50-day averages)."
+            "Currently in no clear trend (price is mixed against the 20/50-day averages)."
           ],
           [
             "Momentum",
@@ -178,7 +178,7 @@
           ],
           [
             "Levels",
-            "Support $142.28 (19.1% away). Resistance $192.22. Prior day's range: $173.11\u2013$181.00."
+            "Support $142.28 (nan% away). Resistance $192.22. Prior day's range: $175.78\u2013$182.73."
           ]
         ]
       },
@@ -188,23 +188,23 @@
     {
       "sym": "AAPL",
       "co": "Apple Inc.",
-      "spot": 332.67,
-      "price": "$332.67",
-      "chg": "-6.3% \u00b7 1mo",
+      "spot": NaN,
+      "price": "$nan",
+      "chg": "nan% \u00b7 1mo",
       "dir": "down",
       "trend": "range",
       "levels": [
         [
           "Support",
-          "$338.15"
+          "$331.28"
         ],
         [
           "Resistance",
-          "$360.83"
+          "$359.50"
         ],
         [
           "Range",
-          "76% of 52wk"
+          "nan% of 52wk"
         ]
       ],
       "call": {
@@ -221,7 +221,7 @@
           ],
           [
             "Levels",
-            "Resistance $360.83 (8.5% away). Support $338.15. Prior day's range: $338.15\u2013$342.35."
+            "Resistance $359.50 (nan% away). Support $331.28. Prior day's range: $331.28\u2013$340.46."
           ]
         ]
       },
@@ -239,7 +239,7 @@
           ],
           [
             "Levels",
-            "Support $338.15 (-1.6% away). Resistance $360.83. Prior day's range: $338.15\u2013$342.35."
+            "Support $331.28 (nan% away). Resistance $359.50. Prior day's range: $331.28\u2013$340.46."
           ]
         ]
       },
@@ -249,10 +249,10 @@
     {
       "sym": "META",
       "co": "Meta Platforms, Inc.",
-      "spot": 659.14,
-      "price": "$659.14",
-      "chg": "+5.8% \u00b7 1mo",
-      "dir": "up",
+      "spot": NaN,
+      "price": "$nan",
+      "chg": "nan% \u00b7 1mo",
+      "dir": "down",
       "trend": "range",
       "levels": [
         [
@@ -261,11 +261,11 @@
         ],
         [
           "Resistance",
-          "$687.47"
+          "$692.65"
         ],
         [
           "Range",
-          "54% of 52wk"
+          "nan% of 52wk"
         ]
       ],
       "call": {
@@ -282,7 +282,7 @@
           ],
           [
             "Levels",
-            "Resistance $687.47 (4.3% away). Support $558.25. Prior day's range: $660.03\u2013$687.47."
+            "Resistance $692.65 (nan% away). Support $558.25. Prior day's range: $657.19\u2013$692.65."
           ]
         ]
       },
@@ -300,12 +300,12 @@
           ],
           [
             "Levels",
-            "Support $558.25 (15.3% away). Resistance $687.47. Prior day's range: $660.03\u2013$687.47."
+            "Support $558.25 (nan% away). Resistance $692.65. Prior day's range: $657.19\u2013$692.65."
           ]
         ]
       },
-      "ivNear": 0.004,
-      "ivFar": 0.002
+      "ivNear": 0.0,
+      "ivFar": 0.0
     }
   ]
 }
