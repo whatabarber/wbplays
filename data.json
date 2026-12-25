@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24",
-  "analysis_date": "2026-12-24",
+  "updated": "2026-12-25",
+  "analysis_date": "2026-12-25",
   "names": [
     {
       "sym": "SPY",
@@ -60,8 +60,8 @@
           ]
         ]
       },
-      "ivNear": 0.0,
-      "ivFar": 0.069
+      "ivNear": 0.046,
+      "ivFar": 0.093
     },
     {
       "sym": "TSLA",
@@ -121,8 +121,8 @@
           ]
         ]
       },
-      "ivNear": 0.056,
-      "ivFar": 0.281
+      "ivNear": 0.19,
+      "ivFar": 0.349
     },
     {
       "sym": "PLTR",
@@ -182,8 +182,8 @@
           ]
         ]
       },
-      "ivNear": 0.105,
-      "ivFar": 0.398
+      "ivNear": 0.336,
+      "ivFar": 0.421
     },
     {
       "sym": "AAPL",
@@ -243,8 +243,8 @@
           ]
         ]
       },
-      "ivNear": 0.067,
-      "ivFar": 0.162
+      "ivNear": 0.106,
+      "ivFar": 0.197
     },
     {
       "sym": "META",
@@ -304,8 +304,8 @@
           ]
         ]
       },
-      "ivNear": 0.03,
-      "ivFar": 0.247
+      "ivNear": 0.185,
+      "ivFar": 0.3
     }
   ]
 }
